@@ -1,0 +1,10 @@
+path: D:\project\python\ultralytics-main\YOLO_dataset\all_data\yolo_dataset01  # 数据集所在路径
+train: train.txt  # 数据集路径下的train.txt
+val: val.txt  # 数据集路径下的val.txt
+test: val.txt  # 数据集路径下的test.txt
+
+# Classes
+names:
+  0: wb
+  1: hb
+  2: hei
